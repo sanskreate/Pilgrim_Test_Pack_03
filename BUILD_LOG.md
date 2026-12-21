@@ -101,6 +101,11 @@ Ones I added:
 The generated labels copy the sample layout, and the same rules were written with that layout in mind. They show the
 rules work. They don't show how it would do on a very different design.
 
+## AI tools I used
+
+- Claude Code (Claude Opus): helped me design the checking approach, and turning a simple OCR pipeline into a web-app,
+  tests and documentation. I ran the app and tests myself, and corrected it where it was wrong (see the next section).
+
 ## What didn't work, and where I corrected the AI
 
 I built this with Claude Code. These came up along the way:
