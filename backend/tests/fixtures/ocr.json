@@ -1,0 +1,3939 @@
+{
+ "A01": {
+  "file": "A01_Red_Vine_Face_Serum.png",
+  "lines": [
+   {
+    "text": "A01 - FRONT",
+    "score": 0.94843,
+    "panel": "front",
+    "box": [
+     509,
+     38,
+     65,
+     13
+    ]
+   },
+   {
+    "text": "PILGRIM",
+    "score": 0.99681,
+    "panel": "front",
+    "box": [
+     66,
+     67,
+     134,
+     27
+    ]
+   },
+   {
+    "text": "Red Vine Face Serum",
+    "score": 0.99969,
+    "panel": "front",
+    "box": [
+     62,
+     211,
+     432,
+     53
+    ]
+   },
+   {
+    "text": "with Resveratrol & Niacinamide",
+    "score": 0.99709,
+    "panel": "front",
+    "box": [
+     66,
+     272,
+     256,
+     23
+    ]
+   },
+   {
+    "text": "Boosts radiance",
+    "score": 0.98395,
+    "panel": "front",
+    "box": [
+     83,
+     337,
+     131,
+     21
+    ]
+   },
+   {
+    "text": "Lightweight, non-sticky",
+    "score": 0.99607,
+    "panel": "front",
+    "box": [
+     75,
+     365,
+     189,
+     25
+    ]
+   },
+   {
+    "text": "Suitable for all skin types",
+    "score": 0.98606,
+    "panel": "front",
+    "box": [
+     75,
+     394,
+     205,
+     24
+    ]
+   },
+   {
+    "text": "30 ml",
+    "score": 0.99964,
+    "panel": "front",
+    "box": [
+     64,
+     860,
+     59,
+     26
+    ]
+   },
+   {
+    "text": "A01 - BACK",
+    "score": 0.98184,
+    "panel": "back",
+    "box": [
+     1087,
+     41,
+     75,
+     16
+    ]
+   },
+   {
+    "text": "DIRECTIONS",
+    "score": 0.99992,
+    "panel": "back",
+    "box": [
+     656,
+     85,
+     93,
+     14
+    ]
+   },
+   {
+    "text": "Apply 2-3 drops on clean skin or scalp. Use daily. For external use only.",
+    "score": 0.98712,
+    "panel": "back",
+    "box": [
+     655,
+     109,
+     414,
+     18
+    ]
+   },
+   {
+    "text": "INGREDIENTS",
+    "score": 0.99994,
+    "panel": "back",
+    "box": [
+     655,
+     143,
+     103,
+     14
+    ]
+   },
+   {
+    "text": "Aqua, Glycerin, Niacinamide, Vitis Vinifera (Red Vine) Extract, Resveratrol,",
+    "score": 0.99228,
+    "panel": "back",
+    "box": [
+     656,
+     167,
+     433,
+     16
+    ]
+   },
+   {
+    "text": "Sodium Hyaluronate, Phenoxyethanol, Ethylhexylglycerin.",
+    "score": 0.98979,
+    "panel": "back",
+    "box": [
+     655,
+     184,
+     338,
+     19
+    ]
+   },
+   {
+    "text": "CAUTION",
+    "score": 0.99986,
+    "panel": "back",
+    "box": [
+     655,
+     219,
+     70,
+     16
+    ]
+   },
+   {
+    "text": "Do a patch test before use. Avoid contact with eyes. Keep out of reach of children.",
+    "score": 0.99428,
+    "panel": "back",
+    "box": [
+     656,
+     243,
+     475,
+     16
+    ]
+   },
+   {
+    "text": "Store in a cool, dry place.",
+    "score": 0.9912,
+    "panel": "back",
+    "box": [
+     655,
+     262,
+     151,
+     18
+    ]
+   },
+   {
+    "text": "Net Qty: 30 ml",
+    "score": 0.98769,
+    "panel": "back",
+    "box": [
+     667,
+     310,
+     92,
+     17
+    ]
+   },
+   {
+    "text": "MRP Rs 649.00(Inclusive of all taxes)",
+    "score": 0.97546,
+    "panel": "back",
+    "box": [
+     667,
+     330,
+     212,
+     20
+    ]
+   },
+   {
+    "text": "Batch No.: PGB2611A",
+    "score": 0.99722,
+    "panel": "back",
+    "box": [
+     668,
+     352,
+     136,
+     15
+    ]
+   },
+   {
+    "text": "Mfg. Date: 11/2026",
+    "score": 0.97592,
+    "panel": "back",
+    "box": [
+     668,
+     373,
+     117,
+     16
+    ]
+   },
+   {
+    "text": "Use before: 10/2028",
+    "score": 0.99741,
+    "panel": "back",
+    "box": [
+     668,
+     392,
+     126,
+     14
+    ]
+   },
+   {
+    "text": "Manufactured by: Sunline Cosmetics Pvt. Ltd., Plot 14, MIDC Phase 2, Taloja, Ralgad410208,",
+    "score": 0.98324,
+    "panel": "back",
+    "box": [
+     655,
+     433,
+     421,
+     14
+    ]
+   },
+   {
+    "text": "Maharashtra",
+    "score": 0.99994,
+    "panel": "back",
+    "box": [
+     655,
+     449,
+     60,
+     13
+    ]
+   },
+   {
+    "text": "Mfg. Lic. No.: MH/COS/2024/1187",
+    "score": 0.99373,
+    "panel": "back",
+    "box": [
+     655,
+     463,
+     156,
+     14
+    ]
+   },
+   {
+    "text": "Marketed by: Pilgrim (mock), 5th Floor, Sample Business Park, Andheri East, Mumbal400069",
+    "score": 0.98968,
+    "panel": "back",
+    "box": [
+     655,
+     489,
+     419,
+     14
+    ]
+   },
+   {
+    "text": "Customer care: care@example.comI 1800-000-0000 (Mon-Sat, 10am-6pm)",
+    "score": 0.97728,
+    "panel": "back",
+    "box": [
+     655,
+     513,
+     341,
+     15
+    ]
+   }
+  ]
+ },
+ "A02": {
+  "file": "A02_Rosemary_Hair_Growth_Oil.png",
+  "lines": [
+   {
+    "text": "A02 - FRONT",
+    "score": 0.97399,
+    "panel": "front",
+    "box": [
+     509,
+     38,
+     65,
+     13
+    ]
+   },
+   {
+    "text": "PILGRIM",
+    "score": 0.98992,
+    "panel": "front",
+    "box": [
+     66,
+     67,
+     134,
+     27
+    ]
+   },
+   {
+    "text": "Rosemary Hair Growth",
+    "score": 0.99978,
+    "panel": "front",
+    "box": [
+     57,
+     202,
+     475,
+     72
+    ]
+   },
+   {
+    "text": "Oil",
+    "score": 0.99972,
+    "panel": "front",
+    "box": [
+     62,
+     257,
+     75,
+     55
+    ]
+   },
+   {
+    "text": "with Biotin & Castor Oil",
+    "score": 0.9966,
+    "panel": "front",
+    "box": [
+     66,
+     322,
+     190,
+     21
+    ]
+   },
+   {
+    "text": "• Nourishes the scalp",
+    "score": 0.99117,
+    "panel": "front",
+    "box": [
+     71,
+     384,
+     171,
+     24
+    ]
+   },
+   {
+    "text": "Reduces hair breakage",
+    "score": 0.9995,
+    "panel": "front",
+    "box": [
+     82,
+     414,
+     186,
+     24
+    ]
+   },
+   {
+    "text": "Non-greasy formula",
+    "score": 0.96587,
+    "panel": "front",
+    "box": [
+     78,
+     444,
+     164,
+     22
+    ]
+   },
+   {
+    "text": "200 ml",
+    "score": 0.97407,
+    "panel": "front",
+    "box": [
+     65,
+     860,
+     69,
+     25
+    ]
+   },
+   {
+    "text": "A02 - BACK",
+    "score": 0.97385,
+    "panel": "back",
+    "box": [
+     1087,
+     41,
+     75,
+     16
+    ]
+   },
+   {
+    "text": "DIRECTIONS",
+    "score": 0.99992,
+    "panel": "back",
+    "box": [
+     656,
+     85,
+     93,
+     14
+    ]
+   },
+   {
+    "text": "Apply 2-3 drops on clean skin or scalp. Use daily. For external use only.",
+    "score": 0.98712,
+    "panel": "back",
+    "box": [
+     655,
+     109,
+     414,
+     18
+    ]
+   },
+   {
+    "text": "INGREDIENTS",
+    "score": 0.99994,
+    "panel": "back",
+    "box": [
+     655,
+     143,
+     103,
+     14
+    ]
+   },
+   {
+    "text": "Ricinus Communis (Castor)Seed Oil, Rosmarinus Officinalis (Rosemary) Leaf Oil,",
+    "score": 0.99318,
+    "panel": "back",
+    "box": [
+     654,
+     165,
+     477,
+     18
+    ]
+   },
+   {
+    "text": "Cocos Nucifera Oil, Biotin, Tocopherol.",
+    "score": 0.98294,
+    "panel": "back",
+    "box": [
+     655,
+     185,
+     227,
+     18
+    ]
+   },
+   {
+    "text": "CAUTION",
+    "score": 0.99986,
+    "panel": "back",
+    "box": [
+     655,
+     219,
+     70,
+     16
+    ]
+   },
+   {
+    "text": "Do a patch test before use. Avoid contact with eyes. Keep out of reach of children.",
+    "score": 0.99428,
+    "panel": "back",
+    "box": [
+     656,
+     243,
+     475,
+     16
+    ]
+   },
+   {
+    "text": "Store in a cool, dry place.",
+    "score": 0.9912,
+    "panel": "back",
+    "box": [
+     655,
+     262,
+     151,
+     18
+    ]
+   },
+   {
+    "text": "Net Qty: 200 ml",
+    "score": 0.99477,
+    "panel": "back",
+    "box": [
+     667,
+     310,
+     100,
+     17
+    ]
+   },
+   {
+    "text": "MRP Rs 499.00(Inclusive of all taxes)",
+    "score": 0.96808,
+    "panel": "back",
+    "box": [
+     667,
+     330,
+     212,
+     20
+    ]
+   },
+   {
+    "text": "Batch No.: PGB2611A",
+    "score": 0.99722,
+    "panel": "back",
+    "box": [
+     668,
+     352,
+     136,
+     15
+    ]
+   },
+   {
+    "text": "Mfg. Date: 11/2026",
+    "score": 0.96305,
+    "panel": "back",
+    "box": [
+     668,
+     372,
+     117,
+     16
+    ]
+   },
+   {
+    "text": "Use before: 10/2028",
+    "score": 0.99741,
+    "panel": "back",
+    "box": [
+     668,
+     392,
+     126,
+     14
+    ]
+   },
+   {
+    "text": "Manufactured by: Sunline Cosmetics Pvt. Ltd., Plot 14, MIDC Phase 2, Taloja, Ralgad410208,",
+    "score": 0.97644,
+    "panel": "back",
+    "box": [
+     655,
+     433,
+     422,
+     14
+    ]
+   },
+   {
+    "text": "Maharashtra",
+    "score": 0.99994,
+    "panel": "back",
+    "box": [
+     655,
+     449,
+     60,
+     13
+    ]
+   },
+   {
+    "text": "Mfg. Lic. No.: MH/COS/2024/1187",
+    "score": 0.99373,
+    "panel": "back",
+    "box": [
+     655,
+     463,
+     156,
+     14
+    ]
+   },
+   {
+    "text": "Marketed by: Pilgrim (mock), 5th Floor, Sample Business Park, Andheri East, Mumbal400069",
+    "score": 0.98968,
+    "panel": "back",
+    "box": [
+     655,
+     489,
+     419,
+     14
+    ]
+   },
+   {
+    "text": "Customer care: care@example.com11800-000-0000 (Mon-Sat, 10am-6pm)",
+    "score": 0.98047,
+    "panel": "back",
+    "box": [
+     655,
+     513,
+     341,
+     15
+    ]
+   }
+  ]
+ },
+ "A02_v2": {
+  "file": "A02_v2_Rosemary_Hair_Growth_Oil.png",
+  "lines": [
+   {
+    "text": "A02_v2 - FRONT",
+    "score": 0.97778,
+    "panel": "front",
+    "box": [
+     492,
+     38,
+     83,
+     16
+    ]
+   },
+   {
+    "text": "PILGRIM",
+    "score": 0.98992,
+    "panel": "front",
+    "box": [
+     66,
+     67,
+     134,
+     27
+    ]
+   },
+   {
+    "text": "Rosemary Hair Growth",
+    "score": 0.99978,
+    "panel": "front",
+    "box": [
+     57,
+     202,
+     475,
+     72
+    ]
+   },
+   {
+    "text": "Oil",
+    "score": 0.99972,
+    "panel": "front",
+    "box": [
+     62,
+     257,
+     75,
+     55
+    ]
+   },
+   {
+    "text": "with Biotin & Castor Oil",
+    "score": 0.9966,
+    "panel": "front",
+    "box": [
+     66,
+     322,
+     190,
+     21
+    ]
+   },
+   {
+    "text": "• Nourishes the scalp",
+    "score": 0.99117,
+    "panel": "front",
+    "box": [
+     71,
+     384,
+     171,
+     24
+    ]
+   },
+   {
+    "text": "Reduces hair breakage",
+    "score": 0.99148,
+    "panel": "front",
+    "box": [
+     82,
+     414,
+     186,
+     24
+    ]
+   },
+   {
+    "text": "Non-greasy formula",
+    "score": 0.96587,
+    "panel": "front",
+    "box": [
+     78,
+     444,
+     164,
+     22
+    ]
+   },
+   {
+    "text": "200 ml",
+    "score": 0.97407,
+    "panel": "front",
+    "box": [
+     65,
+     860,
+     69,
+     25
+    ]
+   },
+   {
+    "text": "A02_v2 - BACK",
+    "score": 0.98719,
+    "panel": "back",
+    "box": [
+     1066,
+     41,
+     96,
+     16
+    ]
+   },
+   {
+    "text": "DIRECTIONS",
+    "score": 0.99992,
+    "panel": "back",
+    "box": [
+     656,
+     85,
+     93,
+     14
+    ]
+   },
+   {
+    "text": "Apply 2-3 drops on clean skin or scalp. Use daily. For external use only.",
+    "score": 0.98712,
+    "panel": "back",
+    "box": [
+     655,
+     109,
+     414,
+     18
+    ]
+   },
+   {
+    "text": "INGREDIENTS",
+    "score": 0.99994,
+    "panel": "back",
+    "box": [
+     655,
+     143,
+     103,
+     14
+    ]
+   },
+   {
+    "text": "Ricinus Communis (Castor)Seed Oil, Rosmarinus Officinalis (Rosemary) Leaf Oil,",
+    "score": 0.99318,
+    "panel": "back",
+    "box": [
+     654,
+     165,
+     477,
+     18
+    ]
+   },
+   {
+    "text": "Cocos Nucifera Oil, Biotin, Tocopherol.",
+    "score": 0.98294,
+    "panel": "back",
+    "box": [
+     655,
+     185,
+     227,
+     18
+    ]
+   },
+   {
+    "text": "CAUTION",
+    "score": 0.99986,
+    "panel": "back",
+    "box": [
+     655,
+     219,
+     70,
+     16
+    ]
+   },
+   {
+    "text": "Do a patch test before use. Avoid contact with eyes. Keep out of reach of children.",
+    "score": 0.99428,
+    "panel": "back",
+    "box": [
+     656,
+     243,
+     475,
+     16
+    ]
+   },
+   {
+    "text": "Store in a cool, dry place.",
+    "score": 0.9912,
+    "panel": "back",
+    "box": [
+     655,
+     262,
+     151,
+     18
+    ]
+   },
+   {
+    "text": "Net Qty: 200 ml",
+    "score": 0.99477,
+    "panel": "back",
+    "box": [
+     667,
+     310,
+     100,
+     17
+    ]
+   },
+   {
+    "text": "MRP Rs 449.00(Inclusive of all taxes)",
+    "score": 0.96258,
+    "panel": "back",
+    "box": [
+     667,
+     330,
+     212,
+     20
+    ]
+   },
+   {
+    "text": "Batch No.: PGB2611A",
+    "score": 0.99722,
+    "panel": "back",
+    "box": [
+     668,
+     352,
+     136,
+     15
+    ]
+   },
+   {
+    "text": "Mfg. Date: 11/2026",
+    "score": 0.97592,
+    "panel": "back",
+    "box": [
+     668,
+     373,
+     117,
+     16
+    ]
+   },
+   {
+    "text": "Use before: 10/2028",
+    "score": 0.99741,
+    "panel": "back",
+    "box": [
+     668,
+     392,
+     126,
+     14
+    ]
+   },
+   {
+    "text": "Manufactured by: Sunline Cosmetics Pvt. Ltd., Plot 14, MIDC Phase 2, Taloja, Ralgad410208,",
+    "score": 0.97644,
+    "panel": "back",
+    "box": [
+     655,
+     433,
+     422,
+     14
+    ]
+   },
+   {
+    "text": "Maharashtra",
+    "score": 0.99994,
+    "panel": "back",
+    "box": [
+     655,
+     449,
+     60,
+     13
+    ]
+   },
+   {
+    "text": "Mfg. Lic. No.: MH/COS/2024/1187",
+    "score": 0.99373,
+    "panel": "back",
+    "box": [
+     655,
+     463,
+     156,
+     14
+    ]
+   },
+   {
+    "text": "Marketed by: Pilgrim (mock), 5th Floor, Sample Business Park, Andheri East, Mumbal400069",
+    "score": 0.98968,
+    "panel": "back",
+    "box": [
+     655,
+     489,
+     419,
+     14
+    ]
+   },
+   {
+    "text": "Customer care: care@example.com11800-000-0000 (Mon-Sat, 10am-6pm)",
+    "score": 0.98047,
+    "panel": "back",
+    "box": [
+     655,
+     513,
+     341,
+     15
+    ]
+   }
+  ]
+ },
+ "A03": {
+  "file": "A03_10pct_Niacinamide_Face_Serum.png",
+  "lines": [
+   {
+    "text": "A03 - FRONT",
+    "score": 0.96249,
+    "panel": "front",
+    "box": [
+     509,
+     38,
+     65,
+     13
+    ]
+   },
+   {
+    "text": "PILGRIM",
+    "score": 0.99318,
+    "panel": "front",
+    "box": [
+     66,
+     66,
+     134,
+     29
+    ]
+   },
+   {
+    "text": "10% Niacinamide Face",
+    "score": 0.99941,
+    "panel": "front",
+    "box": [
+     62,
+     212,
+     457,
+     52
+    ]
+   },
+   {
+    "text": "Serum",
+    "score": 0.99995,
+    "panel": "front",
+    "box": [
+     63,
+     261,
+     141,
+     50
+    ]
+   },
+   {
+    "text": "with Zinc",
+    "score": 0.96919,
+    "panel": "front",
+    "box": [
+     65,
+     320,
+     81,
+     25
+    ]
+   },
+   {
+    "text": "• Helps reduce the look of pores",
+    "score": 0.99713,
+    "panel": "front",
+    "box": [
+     71,
+     385,
+     252,
+     24
+    ]
+   },
+   {
+    "text": "Controls excess oil",
+    "score": 0.98131,
+    "panel": "front",
+    "box": [
+     83,
+     414,
+     153,
+     23
+    ]
+   },
+   {
+    "text": "Fragrance free",
+    "score": 0.99712,
+    "panel": "front",
+    "box": [
+     83,
+     444,
+     121,
+     22
+    ]
+   },
+   {
+    "text": "A03 - BACK",
+    "score": 0.9729,
+    "panel": "back",
+    "box": [
+     1087,
+     41,
+     75,
+     16
+    ]
+   },
+   {
+    "text": "DIRECTIONS",
+    "score": 0.99992,
+    "panel": "back",
+    "box": [
+     656,
+     85,
+     93,
+     14
+    ]
+   },
+   {
+    "text": "Apply 2-3 drops on clean skin or scalp. Use daily. For external use only.",
+    "score": 0.98682,
+    "panel": "back",
+    "box": [
+     655,
+     109,
+     414,
+     18
+    ]
+   },
+   {
+    "text": "INGREDIENTS",
+    "score": 0.99995,
+    "panel": "back",
+    "box": [
+     655,
+     143,
+     103,
+     14
+    ]
+   },
+   {
+    "text": "Aqua, Niacinamide, Zinc PCA, Glycerin, Pentylene Glycol, Xanthan Gum,",
+    "score": 0.98025,
+    "panel": "back",
+    "box": [
+     655,
+     166,
+     426,
+     17
+    ]
+   },
+   {
+    "text": "Phenoxyethanol.",
+    "score": 0.99998,
+    "panel": "back",
+    "box": [
+     655,
+     185,
+     102,
+     18
+    ]
+   },
+   {
+    "text": "CAUTION",
+    "score": 0.99984,
+    "panel": "back",
+    "box": [
+     655,
+     219,
+     70,
+     16
+    ]
+   },
+   {
+    "text": "Do a patch test before use. Avoid contact with eyes. Keep out of reach of children.",
+    "score": 0.984,
+    "panel": "back",
+    "box": [
+     656,
+     243,
+     475,
+     16
+    ]
+   },
+   {
+    "text": "Store in a cool, dry place.",
+    "score": 0.99989,
+    "panel": "back",
+    "box": [
+     656,
+     262,
+     149,
+     16
+    ]
+   },
+   {
+    "text": "MRPRs549.00(Inclusive of all taxes)",
+    "score": 0.99699,
+    "panel": "back",
+    "box": [
+     668,
+     310,
+     212,
+     19
+    ]
+   },
+   {
+    "text": "Batch No.: PGB2611A",
+    "score": 0.99748,
+    "panel": "back",
+    "box": [
+     669,
+     334,
+     136,
+     14
+    ]
+   },
+   {
+    "text": "Mfg. Date: 11/2026",
+    "score": 0.98142,
+    "panel": "back",
+    "box": [
+     667,
+     351,
+     119,
+     19
+    ]
+   },
+   {
+    "text": "Use before: 10/2028",
+    "score": 0.98339,
+    "panel": "back",
+    "box": [
+     668,
+     373,
+     126,
+     14
+    ]
+   },
+   {
+    "text": "Manufactured by: Sunline Cosmetics Pvt. Ltd., Plot 14, MIDC Phase 2, Taloja, Ralgad410208,",
+    "score": 0.98862,
+    "panel": "back",
+    "box": [
+     654,
+     413,
+     422,
+     15
+    ]
+   },
+   {
+    "text": "Maharashtra",
+    "score": 0.99995,
+    "panel": "back",
+    "box": [
+     655,
+     429,
+     60,
+     13
+    ]
+   },
+   {
+    "text": "Mfg. Lic. No.: MH/COS/2024/1187",
+    "score": 0.98703,
+    "panel": "back",
+    "box": [
+     655,
+     444,
+     156,
+     14
+    ]
+   },
+   {
+    "text": "Marketed by: Pilgrim (mock), 5th Floor, Sample Business Park, Andheri East, Mumbal400069",
+    "score": 0.9918,
+    "panel": "back",
+    "box": [
+     655,
+     468,
+     419,
+     14
+    ]
+   },
+   {
+    "text": "Customer care: care@example.comI 1800-000-0000(Mon-Sat, 10am-6pm)",
+    "score": 0.98285,
+    "panel": "back",
+    "box": [
+     655,
+     493,
+     341,
+     15
+    ]
+   }
+  ]
+ },
+ "A04": {
+  "file": "A04_Rosemary_Anti_Hair_Fall_Shampoo.png",
+  "lines": [
+   {
+    "text": "A04 - FRONT",
+    "score": 0.96477,
+    "panel": "front",
+    "box": [
+     509,
+     38,
+     65,
+     13
+    ]
+   },
+   {
+    "text": "PILGRIM",
+    "score": 0.98627,
+    "panel": "front",
+    "box": [
+     66,
+     67,
+     134,
+     27
+    ]
+   },
+   {
+    "text": "Rosemary Anti Hair Fall",
+    "score": 0.99993,
+    "panel": "front",
+    "box": [
+     59,
+     206,
+     493,
+     65
+    ]
+   },
+   {
+    "text": "Shampoo",
+    "score": 0.99981,
+    "panel": "front",
+    "box": [
+     61,
+     258,
+     201,
+     60
+    ]
+   },
+   {
+    "text": "with Biotin",
+    "score": 0.9998,
+    "panel": "front",
+    "box": [
+     66,
+     322,
+     89,
+     21
+    ]
+   },
+   {
+    "text": "Strengthens hair",
+    "score": 0.99992,
+    "panel": "front",
+    "box": [
+     74,
+     386,
+     144,
+     22
+    ]
+   },
+   {
+    "text": "Reduces hair fall due to breakage",
+    "score": 0.99971,
+    "panel": "front",
+    "box": [
+     82,
+     414,
+     264,
+     23
+    ]
+   },
+   {
+    "text": "Sulphate-mild formula",
+    "score": 0.99014,
+    "panel": "front",
+    "box": [
+     83,
+     445,
+     176,
+     21
+    ]
+   },
+   {
+    "text": "Cures hair fall in 2 weeks",
+    "score": 0.99744,
+    "panel": "front",
+    "box": [
+     81,
+     471,
+     202,
+     21
+    ]
+   },
+   {
+    "text": "100% guaranteed results",
+    "score": 0.99979,
+    "panel": "front",
+    "box": [
+     77,
+     500,
+     205,
+     24
+    ]
+   },
+   {
+    "text": "200 ml",
+    "score": 0.96672,
+    "panel": "front",
+    "box": [
+     65,
+     859,
+     69,
+     26
+    ]
+   },
+   {
+    "text": "A04 - BACK",
+    "score": 0.98284,
+    "panel": "back",
+    "box": [
+     1087,
+     41,
+     75,
+     16
+    ]
+   },
+   {
+    "text": "DIRECTIONS",
+    "score": 0.99992,
+    "panel": "back",
+    "box": [
+     656,
+     85,
+     93,
+     14
+    ]
+   },
+   {
+    "text": "Apply 2-3 drops on clean skin or scalp. Use daily. For external use only.",
+    "score": 0.98712,
+    "panel": "back",
+    "box": [
+     655,
+     109,
+     414,
+     18
+    ]
+   },
+   {
+    "text": "INGREDIENTS",
+    "score": 0.99994,
+    "panel": "back",
+    "box": [
+     655,
+     143,
+     103,
+     14
+    ]
+   },
+   {
+    "text": "Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Rosmarinus Officinalis",
+    "score": 0.98768,
+    "panel": "back",
+    "box": [
+     656,
+     166,
+     462,
+     16
+    ]
+   },
+   {
+    "text": "Leaf Extract, Biotin, Panthenol, Sodium Chloride, Sodium Benzoate.",
+    "score": 0.99466,
+    "panel": "back",
+    "box": [
+     655,
+     185,
+     395,
+     16
+    ]
+   },
+   {
+    "text": "CAUTION",
+    "score": 0.99985,
+    "panel": "back",
+    "box": [
+     655,
+     219,
+     70,
+     16
+    ]
+   },
+   {
+    "text": "Do a patch test before use. Avoid contact with eyes. Keep out of reach of children.",
+    "score": 0.99428,
+    "panel": "back",
+    "box": [
+     656,
+     243,
+     475,
+     16
+    ]
+   },
+   {
+    "text": "Store in a cool, dry place.",
+    "score": 0.99984,
+    "panel": "back",
+    "box": [
+     656,
+     263,
+     150,
+     16
+    ]
+   },
+   {
+    "text": "Net Qty: 200 ml",
+    "score": 0.99477,
+    "panel": "back",
+    "box": [
+     667,
+     310,
+     100,
+     17
+    ]
+   },
+   {
+    "text": "MRP Rs399.00 (Inclusive of all taxes)",
+    "score": 0.97617,
+    "panel": "back",
+    "box": [
+     667,
+     330,
+     212,
+     20
+    ]
+   },
+   {
+    "text": "Batch No.: PGB2611A",
+    "score": 0.99722,
+    "panel": "back",
+    "box": [
+     668,
+     352,
+     136,
+     15
+    ]
+   },
+   {
+    "text": "Mfg. Date: 11/2026",
+    "score": 0.96305,
+    "panel": "back",
+    "box": [
+     668,
+     372,
+     117,
+     16
+    ]
+   },
+   {
+    "text": "Use before: 10/2028",
+    "score": 0.99741,
+    "panel": "back",
+    "box": [
+     668,
+     392,
+     126,
+     14
+    ]
+   },
+   {
+    "text": "Manufactured by: Sunline Cosmetics Pvt. Ltd., Plot 14, MIDC Phase 2, Taloja, Ralgad410208,",
+    "score": 0.97644,
+    "panel": "back",
+    "box": [
+     655,
+     433,
+     422,
+     14
+    ]
+   },
+   {
+    "text": "Maharashtra",
+    "score": 0.99994,
+    "panel": "back",
+    "box": [
+     655,
+     449,
+     60,
+     13
+    ]
+   },
+   {
+    "text": "Mfg. Lic. No.: MH/COS/2024/1187",
+    "score": 0.99373,
+    "panel": "back",
+    "box": [
+     655,
+     463,
+     156,
+     14
+    ]
+   },
+   {
+    "text": "Marketed by: Pilgrim (mock), 5th Floor, Sample Business Park, Andheri East, Mumbal400069",
+    "score": 0.98968,
+    "panel": "back",
+    "box": [
+     655,
+     489,
+     419,
+     14
+    ]
+   },
+   {
+    "text": "Customer care: care@example.com11800-000-0000 (Mon-Sat, 10am-6pm)",
+    "score": 0.98047,
+    "panel": "back",
+    "box": [
+     655,
+     513,
+     341,
+     15
+    ]
+   }
+  ]
+ },
+ "A05": {
+  "file": "A05_Vitamin_C_Day_Cream.png",
+  "lines": [
+   {
+    "text": "A05 -FRONT",
+    "score": 0.98219,
+    "panel": "front",
+    "box": [
+     508,
+     38,
+     66,
+     15
+    ]
+   },
+   {
+    "text": "PILGRIM",
+    "score": 0.98052,
+    "panel": "front",
+    "box": [
+     66,
+     66,
+     135,
+     29
+    ]
+   },
+   {
+    "text": "Vitamin C Day Cream",
+    "score": 0.99993,
+    "panel": "front",
+    "box": [
+     59,
+     209,
+     443,
+     60
+    ]
+   },
+   {
+    "text": "with Kakadu Plum",
+    "score": 0.99983,
+    "panel": "front",
+    "box": [
+     65,
+     271,
+     151,
+     24
+    ]
+   },
+   {
+    "text": "Brightens dull skin",
+    "score": 0.99985,
+    "panel": "front",
+    "box": [
+     81,
+     337,
+     150,
+     23
+    ]
+   },
+   {
+    "text": "Even-looking tone",
+    "score": 0.99948,
+    "panel": "front",
+    "box": [
+     80,
+     365,
+     150,
+     24
+    ]
+   },
+   {
+    "text": "For daily use",
+    "score": 0.99988,
+    "panel": "front",
+    "box": [
+     75,
+     393,
+     115,
+     26
+    ]
+   },
+   {
+    "text": "50 g",
+    "score": 0.99723,
+    "panel": "front",
+    "box": [
+     62,
+     858,
+     52,
+     33
+    ]
+   },
+   {
+    "text": "A05 - BACK",
+    "score": 0.97767,
+    "panel": "back",
+    "box": [
+     1087,
+     41,
+     75,
+     16
+    ]
+   },
+   {
+    "text": "DIRECTIONS",
+    "score": 0.99992,
+    "panel": "back",
+    "box": [
+     656,
+     85,
+     93,
+     14
+    ]
+   },
+   {
+    "text": "Apply 2-3 drops on clean skin or scalp. Use daily. For external use only.",
+    "score": 0.98712,
+    "panel": "back",
+    "box": [
+     655,
+     109,
+     414,
+     18
+    ]
+   },
+   {
+    "text": "INGREDIENTS",
+    "score": 0.99994,
+    "panel": "back",
+    "box": [
+     655,
+     143,
+     103,
+     14
+    ]
+   },
+   {
+    "text": "Aqua, Glycerin, Terminalia Ferdinandiana Fruit Extract, CetearylAlcohol,",
+    "score": 0.99433,
+    "panel": "back",
+    "box": [
+     656,
+     167,
+     419,
+     16
+    ]
+   },
+   {
+    "text": "Tocopherol, Phenoxyethanol.",
+    "score": 0.99954,
+    "panel": "back",
+    "box": [
+     656,
+     185,
+     172,
+     18
+    ]
+   },
+   {
+    "text": "CAUTION",
+    "score": 0.99985,
+    "panel": "back",
+    "box": [
+     655,
+     219,
+     70,
+     16
+    ]
+   },
+   {
+    "text": "Do a patch test before use. Avoid contact with eyes. Keep out of reach of children.",
+    "score": 0.99428,
+    "panel": "back",
+    "box": [
+     656,
+     243,
+     475,
+     16
+    ]
+   },
+   {
+    "text": "Store in a cool, dry place.",
+    "score": 0.99305,
+    "panel": "back",
+    "box": [
+     655,
+     262,
+     151,
+     18
+    ]
+   },
+   {
+    "text": "Net Qty: 50 g",
+    "score": 0.97241,
+    "panel": "back",
+    "box": [
+     667,
+     309,
+     87,
+     19
+    ]
+   },
+   {
+    "text": "MRP Rs 499.00 (Incluslve of all taxes)",
+    "score": 0.9783,
+    "panel": "back",
+    "box": [
+     667,
+     330,
+     212,
+     20
+    ]
+   },
+   {
+    "text": "Batch No.: PGB2611A",
+    "score": 0.9727,
+    "panel": "back",
+    "box": [
+     668,
+     352,
+     136,
+     15
+    ]
+   },
+   {
+    "text": "Mfg. Date: 11/2026",
+    "score": 0.96186,
+    "panel": "back",
+    "box": [
+     668,
+     373,
+     117,
+     16
+    ]
+   },
+   {
+    "text": "Use before: 10/2028",
+    "score": 0.99811,
+    "panel": "back",
+    "box": [
+     668,
+     392,
+     126,
+     14
+    ]
+   },
+   {
+    "text": "Manufactured by: Sunline Cosmetics Pvt. Ltd., Plot 14, MIDC Phase 2, Taloja, Ralgad410208,",
+    "score": 0.97644,
+    "panel": "back",
+    "box": [
+     655,
+     433,
+     422,
+     14
+    ]
+   },
+   {
+    "text": "Maharashtra",
+    "score": 0.99994,
+    "panel": "back",
+    "box": [
+     655,
+     449,
+     60,
+     13
+    ]
+   },
+   {
+    "text": "Mfg. Lic. No.: MH/COS/2024/1187",
+    "score": 0.99674,
+    "panel": "back",
+    "box": [
+     655,
+     463,
+     156,
+     14
+    ]
+   },
+   {
+    "text": "Marketed by: Pilgrim (mock), 5th Floor, Sample Business Park, Andheri East, Mumbal400069",
+    "score": 0.98968,
+    "panel": "back",
+    "box": [
+     655,
+     489,
+     419,
+     14
+    ]
+   },
+   {
+    "text": "Customer care: care@example.com11800-000-0000 (Mon-Sat, 10am-6pm)",
+    "score": 0.98047,
+    "panel": "back",
+    "box": [
+     655,
+     513,
+     341,
+     15
+    ]
+   }
+  ]
+ },
+ "A06": {
+  "file": "A06_Matte_Sunscreen_SPF_50.png",
+  "lines": [
+   {
+    "text": "A06 -FRONT",
+    "score": 0.97929,
+    "panel": "front",
+    "box": [
+     508,
+     38,
+     66,
+     15
+    ]
+   },
+   {
+    "text": "PILGRIM",
+    "score": 0.97507,
+    "panel": "front",
+    "box": [
+     66,
+     67,
+     134,
+     27
+    ]
+   },
+   {
+    "text": "Matte Sunscreen SPF",
+    "score": 0.99993,
+    "panel": "front",
+    "box": [
+     58,
+     206,
+     437,
+     60
+    ]
+   },
+   {
+    "text": "50",
+    "score": 0.99998,
+    "panel": "front",
+    "box": [
+     61,
+     266,
+     67,
+     52
+    ]
+   },
+   {
+    "text": "PA++++, broad spectrum",
+    "score": 0.99897,
+    "panel": "front",
+    "box": [
+     65,
+     320,
+     208,
+     25
+    ]
+   },
+   {
+    "text": "SPF 50 PA++++",
+    "score": 0.98548,
+    "panel": "front",
+    "box": [
+     74,
+     385,
+     141,
+     22
+    ]
+   },
+   {
+    "text": "No white cast",
+    "score": 0.99971,
+    "panel": "front",
+    "box": [
+     76,
+     414,
+     120,
+     22
+    ]
+   },
+   {
+    "text": "Matte finish",
+    "score": 0.99774,
+    "panel": "front",
+    "box": [
+     76,
+     444,
+     104,
+     21
+    ]
+   },
+   {
+    "text": "50 g",
+    "score": 0.9961,
+    "panel": "front",
+    "box": [
+     62,
+     858,
+     52,
+     33
+    ]
+   },
+   {
+    "text": "A06 - BACK",
+    "score": 0.97008,
+    "panel": "back",
+    "box": [
+     1087,
+     41,
+     75,
+     16
+    ]
+   },
+   {
+    "text": "DIRECTIONS",
+    "score": 0.99992,
+    "panel": "back",
+    "box": [
+     656,
+     85,
+     93,
+     14
+    ]
+   },
+   {
+    "text": "Apply 2-3 drops on clean skin or scalp. Use daily. For external use only.",
+    "score": 0.98299,
+    "panel": "back",
+    "box": [
+     655,
+     109,
+     414,
+     18
+    ]
+   },
+   {
+    "text": "INGREDIENTS",
+    "score": 0.99989,
+    "panel": "back",
+    "box": [
+     655,
+     143,
+     103,
+     14
+    ]
+   },
+   {
+    "text": "Aqua, Ethylhexyl Methoxycinnamate, Zinc Oxide, Titanium Dioxide, Glycerin,",
+    "score": 0.98094,
+    "panel": "back",
+    "box": [
+     655,
+     166,
+     445,
+     17
+    ]
+   },
+   {
+    "text": "Silica, Niacinamide, Phenoxyethanol.",
+    "score": 0.99508,
+    "panel": "back",
+    "box": [
+     655,
+     185,
+     217,
+     17
+    ]
+   },
+   {
+    "text": "CAUTION",
+    "score": 0.99984,
+    "panel": "back",
+    "box": [
+     655,
+     219,
+     70,
+     16
+    ]
+   },
+   {
+    "text": "Do a patch test before use. Avoid contact with eyes. Keep out of reach of children.",
+    "score": 0.99669,
+    "panel": "back",
+    "box": [
+     656,
+     243,
+     475,
+     16
+    ]
+   },
+   {
+    "text": "Store in a cool, dry place.",
+    "score": 0.98301,
+    "panel": "back",
+    "box": [
+     655,
+     262,
+     151,
+     18
+    ]
+   },
+   {
+    "text": "Net Qty: 50 g",
+    "score": 0.99836,
+    "panel": "back",
+    "box": [
+     667,
+     309,
+     87,
+     19
+    ]
+   },
+   {
+    "text": "MRP Rs 499.00 (Incluslve of all taxes)",
+    "score": 0.94165,
+    "panel": "back",
+    "box": [
+     667,
+     329,
+     213,
+     21
+    ]
+   },
+   {
+    "text": "Mfg. Date: 11/2026",
+    "score": 0.99498,
+    "panel": "back",
+    "box": [
+     668,
+     352,
+     118,
+     18
+    ]
+   },
+   {
+    "text": "Manufactured by: Sunline Cosmetics Pvt. Ltd., Plot 14, MIDC Phase 2, Taloja, Ralgad410208,",
+    "score": 0.96996,
+    "panel": "back",
+    "box": [
+     655,
+     393,
+     422,
+     15
+    ]
+   },
+   {
+    "text": "Maharashtra",
+    "score": 0.99992,
+    "panel": "back",
+    "box": [
+     655,
+     410,
+     60,
+     13
+    ]
+   },
+   {
+    "text": "Mfg. Lic. No.: MH/COS/2024/1187",
+    "score": 0.97224,
+    "panel": "back",
+    "box": [
+     655,
+     424,
+     156,
+     14
+    ]
+   },
+   {
+    "text": "Marketed by: Pilgrim (mock), 5th Floor, Sample Business Park, Andheri East, Mumbal400069",
+    "score": 0.98758,
+    "panel": "back",
+    "box": [
+     656,
+     450,
+     418,
+     12
+    ]
+   },
+   {
+    "text": "Customer care: care@example.comI 1800-000-0000(Mon-Sat, 10am-6pm)",
+    "score": 0.9782,
+    "panel": "back",
+    "box": [
+     655,
+     474,
+     341,
+     15
+    ]
+   }
+  ]
+ },
+ "A07": {
+  "file": "A07_10pct_Niacinamide_Face_Serum.png",
+  "lines": [
+   {
+    "text": "A07 - FRONT",
+    "score": 0.93887,
+    "panel": "front",
+    "box": [
+     509,
+     38,
+     65,
+     13
+    ]
+   },
+   {
+    "text": "PILGRIM",
+    "score": 0.98928,
+    "panel": "front",
+    "box": [
+     66,
+     66,
+     134,
+     29
+    ]
+   },
+   {
+    "text": "10% Niacinamde Face",
+    "score": 0.99897,
+    "panel": "front",
+    "box": [
+     62,
+     212,
+     442,
+     51
+    ]
+   },
+   {
+    "text": "Serum",
+    "score": 0.99994,
+    "panel": "front",
+    "box": [
+     63,
+     260,
+     141,
+     51
+    ]
+   },
+   {
+    "text": "with Zinc",
+    "score": 0.99971,
+    "panel": "front",
+    "box": [
+     65,
+     320,
+     79,
+     23
+    ]
+   },
+   {
+    "text": "• Helps reduce the look of pores",
+    "score": 0.99675,
+    "panel": "front",
+    "box": [
+     71,
+     385,
+     252,
+     23
+    ]
+   },
+   {
+    "text": "Controls excess oil",
+    "score": 0.99992,
+    "panel": "front",
+    "box": [
+     83,
+     414,
+     153,
+     22
+    ]
+   },
+   {
+    "text": "Fragrance free",
+    "score": 0.99779,
+    "panel": "front",
+    "box": [
+     83,
+     444,
+     121,
+     22
+    ]
+   },
+   {
+    "text": "30 ml",
+    "score": 0.96258,
+    "panel": "front",
+    "box": [
+     64,
+     859,
+     60,
+     27
+    ]
+   },
+   {
+    "text": "A07 - BACK",
+    "score": 0.97591,
+    "panel": "back",
+    "box": [
+     1087,
+     41,
+     75,
+     16
+    ]
+   },
+   {
+    "text": "DIRECTONS",
+    "score": 0.99994,
+    "panel": "back",
+    "box": [
+     656,
+     86,
+     89,
+     14
+    ]
+   },
+   {
+    "text": "Apply 2-3 drops on clean skin or scalp. Use daily. For external use only.",
+    "score": 0.98712,
+    "panel": "back",
+    "box": [
+     655,
+     109,
+     414,
+     18
+    ]
+   },
+   {
+    "text": "INGREDIENTS",
+    "score": 0.99995,
+    "panel": "back",
+    "box": [
+     655,
+     143,
+     103,
+     14
+    ]
+   },
+   {
+    "text": "Aqua, Niacinamde, Zinc PCA, Glycerin, Pentylene Glycol, Xanthan Gum,",
+    "score": 0.98718,
+    "panel": "back",
+    "box": [
+     656,
+     167,
+     422,
+     16
+    ]
+   },
+   {
+    "text": "Phenoxyethanol.",
+    "score": 0.99998,
+    "panel": "back",
+    "box": [
+     655,
+     185,
+     102,
+     18
+    ]
+   },
+   {
+    "text": "CAUTION",
+    "score": 0.99985,
+    "panel": "back",
+    "box": [
+     655,
+     219,
+     70,
+     16
+    ]
+   },
+   {
+    "text": "Do a patch test before use. Avoid contact with eyes. Keep out of reach of children.",
+    "score": 0.99428,
+    "panel": "back",
+    "box": [
+     656,
+     243,
+     475,
+     16
+    ]
+   },
+   {
+    "text": "Store in a cool, dry place.",
+    "score": 0.99985,
+    "panel": "back",
+    "box": [
+     656,
+     263,
+     150,
+     16
+    ]
+   },
+   {
+    "text": "Net Qty: 30 ml",
+    "score": 0.99555,
+    "panel": "back",
+    "box": [
+     667,
+     310,
+     92,
+     17
+    ]
+   },
+   {
+    "text": "MRP Rs 549.00 (Incluslve of all taxes)",
+    "score": 0.97857,
+    "panel": "back",
+    "box": [
+     667,
+     330,
+     212,
+     20
+    ]
+   },
+   {
+    "text": "Batch No.: PGB2611A",
+    "score": 0.9727,
+    "panel": "back",
+    "box": [
+     668,
+     352,
+     136,
+     15
+    ]
+   },
+   {
+    "text": "Mfg. Date: 11/2026",
+    "score": 0.96186,
+    "panel": "back",
+    "box": [
+     668,
+     373,
+     117,
+     16
+    ]
+   },
+   {
+    "text": "Use before: 10/2028",
+    "score": 0.99811,
+    "panel": "back",
+    "box": [
+     668,
+     392,
+     126,
+     14
+    ]
+   },
+   {
+    "text": "Manufactured by: Sunline Cosmetics Pvt. Ltd., Plot 14, MIDC Phase 2, Taloja, Ralgad410208,",
+    "score": 0.97644,
+    "panel": "back",
+    "box": [
+     655,
+     433,
+     422,
+     14
+    ]
+   },
+   {
+    "text": "Maharashtra",
+    "score": 0.99994,
+    "panel": "back",
+    "box": [
+     655,
+     449,
+     60,
+     13
+    ]
+   },
+   {
+    "text": "Mfg. Lic. No.: MH/COS/2024/1187",
+    "score": 0.99674,
+    "panel": "back",
+    "box": [
+     655,
+     463,
+     156,
+     14
+    ]
+   },
+   {
+    "text": "Marketed by: Pilgrim (mock), 5th Floor, Sample Business Park, Andheri East, Mumbal400069",
+    "score": 0.98968,
+    "panel": "back",
+    "box": [
+     655,
+     489,
+     419,
+     14
+    ]
+   },
+   {
+    "text": "Customer care: care@example.comI 1800-000-0000 (Mon-Sat, 10am-6pm)",
+    "score": 0.97728,
+    "panel": "back",
+    "box": [
+     655,
+     513,
+     341,
+     15
+    ]
+   }
+  ]
+ },
+ "A08": {
+  "file": "A08_Hyaluronic_Moisturiser.png",
+  "lines": [
+   {
+    "text": "A08 - FRONT",
+    "score": 0.97642,
+    "panel": "front",
+    "box": [
+     508,
+     38,
+     66,
+     15
+    ]
+   },
+   {
+    "text": "PILGRIM",
+    "score": 0.99502,
+    "panel": "front",
+    "box": [
+     66,
+     66,
+     133,
+     28
+    ]
+   },
+   {
+    "text": "Hyaluronic Moisturiser",
+    "score": 0.99994,
+    "panel": "front",
+    "box": [
+     61,
+     211,
+     473,
+     59
+    ]
+   },
+   {
+    "text": "72-hour hydration",
+    "score": 0.99997,
+    "panel": "front",
+    "box": [
+     66,
+     271,
+     148,
+     26
+    ]
+   },
+   {
+    "text": "• Long-lasting hydration",
+    "score": 0.98426,
+    "panel": "front",
+    "box": [
+     72,
+     337,
+     187,
+     23
+    ]
+   },
+   {
+    "text": "• Lightweight gel-cream",
+    "score": 0.96155,
+    "panel": "front",
+    "box": [
+     71,
+     365,
+     188,
+     24
+    ]
+   },
+   {
+    "text": "Dermatologically tested",
+    "score": 0.9974,
+    "panel": "front",
+    "box": [
+     79,
+     393,
+     191,
+     25
+    ]
+   },
+   {
+    "text": "50 g",
+    "score": 0.98824,
+    "panel": "front",
+    "box": [
+     62,
+     858,
+     52,
+     33
+    ]
+   },
+   {
+    "text": "A08 - BACK",
+    "score": 0.97474,
+    "panel": "back",
+    "box": [
+     1087,
+     41,
+     75,
+     16
+    ]
+   },
+   {
+    "text": "DIRECTIONS",
+    "score": 0.99992,
+    "panel": "back",
+    "box": [
+     656,
+     85,
+     93,
+     14
+    ]
+   },
+   {
+    "text": "Apply 2-3 drops on clean skin or scalp. Use daily. For external use only.",
+    "score": 0.98712,
+    "panel": "back",
+    "box": [
+     655,
+     109,
+     414,
+     18
+    ]
+   },
+   {
+    "text": "INGREDIENTS",
+    "score": 0.99995,
+    "panel": "back",
+    "box": [
+     655,
+     143,
+     103,
+     14
+    ]
+   },
+   {
+    "text": "Aqua, Glycerin, Sodium Hyaluronate, Squalane, Cetearyl Alcohol, Ceramide NP,",
+    "score": 0.99098,
+    "panel": "back",
+    "box": [
+     655,
+     166,
+     464,
+     17
+    ]
+   },
+   {
+    "text": "Phenoxyethanol.",
+    "score": 0.99998,
+    "panel": "back",
+    "box": [
+     655,
+     184,
+     101,
+     18
+    ]
+   },
+   {
+    "text": "CAUTION",
+    "score": 0.99984,
+    "panel": "back",
+    "box": [
+     655,
+     219,
+     70,
+     16
+    ]
+   },
+   {
+    "text": "Do a patch test before use. Avoid contact with eyes. Keep out of reach of children.",
+    "score": 0.99428,
+    "panel": "back",
+    "box": [
+     656,
+     243,
+     475,
+     16
+    ]
+   },
+   {
+    "text": "Store in a cool, dry place.",
+    "score": 0.99985,
+    "panel": "back",
+    "box": [
+     656,
+     263,
+     150,
+     16
+    ]
+   },
+   {
+    "text": "Net Qty: 50 g",
+    "score": 0.97496,
+    "panel": "back",
+    "box": [
+     667,
+     309,
+     87,
+     19
+    ]
+   },
+   {
+    "text": "MRP Rs 449.00 (Incluslve of all taxes)",
+    "score": 0.97618,
+    "panel": "back",
+    "box": [
+     667,
+     330,
+     212,
+     20
+    ]
+   },
+   {
+    "text": "Batch No.: PGB2611A",
+    "score": 0.99446,
+    "panel": "back",
+    "box": [
+     669,
+     353,
+     136,
+     15
+    ]
+   },
+   {
+    "text": "Mfg. Date: 11/2026",
+    "score": 0.96186,
+    "panel": "back",
+    "box": [
+     668,
+     373,
+     117,
+     16
+    ]
+   },
+   {
+    "text": "Use before: 10/2028",
+    "score": 0.99811,
+    "panel": "back",
+    "box": [
+     668,
+     392,
+     126,
+     14
+    ]
+   },
+   {
+    "text": "Manufactured by: Sunline Cosmetics Pvt. Ltd., Plot 14, MIDC Phase 2, Taloja, Ralgad410208,",
+    "score": 0.97644,
+    "panel": "back",
+    "box": [
+     655,
+     433,
+     422,
+     14
+    ]
+   },
+   {
+    "text": "Maharashtra",
+    "score": 0.99994,
+    "panel": "back",
+    "box": [
+     655,
+     449,
+     60,
+     13
+    ]
+   },
+   {
+    "text": "Mfg. Lic. No.: MH/COS/2024/1187",
+    "score": 0.99674,
+    "panel": "back",
+    "box": [
+     655,
+     463,
+     156,
+     14
+    ]
+   },
+   {
+    "text": "Marketed by: Pilgrim (mock), 5th Floor, Sample Business Park, Andheri East, Mumbal400069",
+    "score": 0.98968,
+    "panel": "back",
+    "box": [
+     655,
+     489,
+     419,
+     14
+    ]
+   },
+   {
+    "text": "Customer care: care@example.comI 1800-000-0000 (Mon-Sat, 10am-6pm)",
+    "score": 0.97728,
+    "panel": "back",
+    "box": [
+     655,
+     513,
+     341,
+     15
+    ]
+   }
+  ]
+ },
+ "A09": {
+  "file": "A09_Rosemary_Hair_Growth_Oil.png",
+  "lines": [
+   {
+    "text": "A09 - FRONT",
+    "score": 0.96696,
+    "panel": "front",
+    "box": [
+     509,
+     38,
+     65,
+     13
+    ]
+   },
+   {
+    "text": "PILGRIM",
+    "score": 0.98992,
+    "panel": "front",
+    "box": [
+     66,
+     67,
+     134,
+     27
+    ]
+   },
+   {
+    "text": "Rosemary Hair Growth",
+    "score": 0.99978,
+    "panel": "front",
+    "box": [
+     57,
+     202,
+     475,
+     72
+    ]
+   },
+   {
+    "text": "Oil",
+    "score": 0.99972,
+    "panel": "front",
+    "box": [
+     62,
+     257,
+     75,
+     55
+    ]
+   },
+   {
+    "text": "with Biotin & Castor Oil",
+    "score": 0.99155,
+    "panel": "front",
+    "box": [
+     66,
+     321,
+     190,
+     21
+    ]
+   },
+   {
+    "text": "• Nourishes the scalp",
+    "score": 0.99117,
+    "panel": "front",
+    "box": [
+     71,
+     384,
+     171,
+     24
+    ]
+   },
+   {
+    "text": "Reduces hair breakage",
+    "score": 0.99148,
+    "panel": "front",
+    "box": [
+     82,
+     414,
+     186,
+     24
+    ]
+   },
+   {
+    "text": "Non-greasy formula",
+    "score": 0.96587,
+    "panel": "front",
+    "box": [
+     78,
+     444,
+     164,
+     22
+    ]
+   },
+   {
+    "text": "200 g",
+    "score": 0.99374,
+    "panel": "front",
+    "box": [
+     64,
+     858,
+     61,
+     32
+    ]
+   },
+   {
+    "text": "A09 - BACK",
+    "score": 0.981,
+    "panel": "back",
+    "box": [
+     1087,
+     41,
+     75,
+     16
+    ]
+   },
+   {
+    "text": "DIRECTIONS",
+    "score": 0.99992,
+    "panel": "back",
+    "box": [
+     656,
+     85,
+     93,
+     14
+    ]
+   },
+   {
+    "text": "Apply 2-3 drops on clean skin or scalp. Use daily. For external use only.",
+    "score": 0.98712,
+    "panel": "back",
+    "box": [
+     655,
+     109,
+     414,
+     18
+    ]
+   },
+   {
+    "text": "INGREDIENTS",
+    "score": 0.99994,
+    "panel": "back",
+    "box": [
+     655,
+     143,
+     103,
+     14
+    ]
+   },
+   {
+    "text": "Ricinus Communis (Castor)Seed Oil, Rosmarinus Officinalis (Rosemary) Leaf Oil,",
+    "score": 0.99318,
+    "panel": "back",
+    "box": [
+     654,
+     165,
+     477,
+     18
+    ]
+   },
+   {
+    "text": "Cocos Nucifera Oil, Biotin, Tocopherol.",
+    "score": 0.98294,
+    "panel": "back",
+    "box": [
+     655,
+     185,
+     227,
+     18
+    ]
+   },
+   {
+    "text": "CAUTION",
+    "score": 0.99986,
+    "panel": "back",
+    "box": [
+     655,
+     219,
+     70,
+     16
+    ]
+   },
+   {
+    "text": "Do a patch test before use. Avoid contact with eyes. Keep out of reach of children.",
+    "score": 0.99428,
+    "panel": "back",
+    "box": [
+     656,
+     243,
+     475,
+     16
+    ]
+   },
+   {
+    "text": "Store in a cool, dry place.",
+    "score": 0.9912,
+    "panel": "back",
+    "box": [
+     655,
+     262,
+     151,
+     18
+    ]
+   },
+   {
+    "text": "Net Qty: 200 g",
+    "score": 0.98459,
+    "panel": "back",
+    "box": [
+     667,
+     309,
+     93,
+     19
+    ]
+   },
+   {
+    "text": "MRP Rs 449.00(Inclusive of all taxes)",
+    "score": 0.96258,
+    "panel": "back",
+    "box": [
+     667,
+     330,
+     212,
+     20
+    ]
+   },
+   {
+    "text": "Batch No.: PGB2611A",
+    "score": 0.99722,
+    "panel": "back",
+    "box": [
+     668,
+     352,
+     136,
+     15
+    ]
+   },
+   {
+    "text": "Mfg. Date: 11/2026",
+    "score": 0.97592,
+    "panel": "back",
+    "box": [
+     668,
+     373,
+     117,
+     16
+    ]
+   },
+   {
+    "text": "Use before: 10/2028",
+    "score": 0.99741,
+    "panel": "back",
+    "box": [
+     668,
+     392,
+     126,
+     14
+    ]
+   },
+   {
+    "text": "Manufactured by: Sunline Cosmetics Pvt. Ltd., Plot 14, MIDC Phase 2, Taloja, Ralgad410208,",
+    "score": 0.97644,
+    "panel": "back",
+    "box": [
+     655,
+     433,
+     422,
+     14
+    ]
+   },
+   {
+    "text": "Maharashtra",
+    "score": 0.99994,
+    "panel": "back",
+    "box": [
+     655,
+     449,
+     60,
+     13
+    ]
+   },
+   {
+    "text": "Mfg. Lic. No.: MH/COS/2024/1187",
+    "score": 0.99373,
+    "panel": "back",
+    "box": [
+     655,
+     463,
+     156,
+     14
+    ]
+   },
+   {
+    "text": "Marketed by: Pilgrim (mock), 5th Floor, Sample Business Park, Andheri East, Mumbal400069",
+    "score": 0.98968,
+    "panel": "back",
+    "box": [
+     655,
+     489,
+     419,
+     14
+    ]
+   },
+   {
+    "text": "Customer care: care@example.com11800-000-0000 (Mon-Sat, 10am-6pm)",
+    "score": 0.98047,
+    "panel": "back",
+    "box": [
+     655,
+     513,
+     341,
+     15
+    ]
+   }
+  ]
+ },
+ "A10": {
+  "file": "A10_Korean_Rice_Face_Wash.png",
+  "lines": [
+   {
+    "text": "A10 - FRONT",
+    "score": 0.95679,
+    "panel": "front",
+    "box": [
+     509,
+     38,
+     65,
+     13
+    ]
+   },
+   {
+    "text": "PILGRIM",
+    "score": 0.99033,
+    "panel": "front",
+    "box": [
+     66,
+     66,
+     134,
+     29
+    ]
+   },
+   {
+    "text": "Korean Rice Face Wash",
+    "score": 0.99975,
+    "panel": "front",
+    "box": [
+     62,
+     211,
+     473,
+     53
+    ]
+   },
+   {
+    "text": "with Rice Water",
+    "score": 0.99576,
+    "panel": "front",
+    "box": [
+     65,
+     271,
+     134,
+     23
+    ]
+   },
+   {
+    "text": "• Gentle daily cleanser",
+    "score": 0.96808,
+    "panel": "front",
+    "box": [
+     73,
+     336,
+     179,
+     24
+    ]
+   },
+   {
+    "text": "Soap free",
+    "score": 0.99989,
+    "panel": "front",
+    "box": [
+     75,
+     364,
+     92,
+     25
+    ]
+   },
+   {
+    "text": "Leaves skin soft",
+    "score": 0.97206,
+    "panel": "front",
+    "box": [
+     75,
+     395,
+     139,
+     19
+    ]
+   },
+   {
+    "text": "100 ml",
+    "score": 0.99954,
+    "panel": "front",
+    "box": [
+     66,
+     859,
+     68,
+     27
+    ]
+   },
+   {
+    "text": "A10 - BACK",
+    "score": 0.9729,
+    "panel": "back",
+    "box": [
+     1087,
+     41,
+     75,
+     16
+    ]
+   },
+   {
+    "text": "DIRECTIONS",
+    "score": 0.99992,
+    "panel": "back",
+    "box": [
+     656,
+     85,
+     93,
+     14
+    ]
+   },
+   {
+    "text": "Apply 2-3 drops on clean skin or scalp. Use daily. For external use only.",
+    "score": 0.99362,
+    "panel": "back",
+    "box": [
+     654,
+     108,
+     416,
+     20
+    ]
+   },
+   {
+    "text": "INGREDIENTS",
+    "score": 0.99993,
+    "panel": "back",
+    "box": [
+     655,
+     143,
+     103,
+     14
+    ]
+   },
+   {
+    "text": "Aqua, Sodium Cocoyl Glycinate, Oryza Sativa (Rice) Extract, Glycerin,",
+    "score": 0.99633,
+    "panel": "back",
+    "box": [
+     655,
+     166,
+     409,
+     17
+    ]
+   },
+   {
+    "text": "Cocamidopropyl Betaine, Sodium Benzoate.",
+    "score": 0.992,
+    "panel": "back",
+    "box": [
+     655,
+     185,
+     260,
+     18
+    ]
+   },
+   {
+    "text": "CAUTION",
+    "score": 0.99988,
+    "panel": "back",
+    "box": [
+     654,
+     218,
+     71,
+     17
+    ]
+   },
+   {
+    "text": "Do a patch test before use. Avoid contact with eyes. Keep out of reach of children.",
+    "score": 0.99528,
+    "panel": "back",
+    "box": [
+     656,
+     243,
+     474,
+     16
+    ]
+   },
+   {
+    "text": "Store in a cool, dry place.",
+    "score": 0.99792,
+    "panel": "back",
+    "box": [
+     655,
+     261,
+     151,
+     19
+    ]
+   },
+   {
+    "text": "Net Qty: 100 ml",
+    "score": 0.99483,
+    "panel": "back",
+    "box": [
+     667,
+     310,
+     100,
+     17
+    ]
+   },
+   {
+    "text": "MRP Rs349.00(Inclusive of all taxes)",
+    "score": 0.97309,
+    "panel": "back",
+    "box": [
+     667,
+     330,
+     212,
+     19
+    ]
+   },
+   {
+    "text": "Batch No.: PGB2611A",
+    "score": 0.99156,
+    "panel": "back",
+    "box": [
+     668,
+     351,
+     137,
+     16
+    ]
+   },
+   {
+    "text": "Mfg. Date: 11/2026",
+    "score": 0.98954,
+    "panel": "back",
+    "box": [
+     668,
+     373,
+     118,
+     16
+    ]
+   },
+   {
+    "text": "Use before: 10/2028",
+    "score": 0.98194,
+    "panel": "back",
+    "box": [
+     668,
+     392,
+     126,
+     14
+    ]
+   },
+   {
+    "text": "Marketed by: Pilgrim (mock), 5th Floor, Sample Business Park, Andheri East, Mumbal400069",
+    "score": 0.97697,
+    "panel": "back",
+    "box": [
+     655,
+     432,
+     420,
+     16
+    ]
+   }
+  ]
+ },
+ "A11": {
+  "file": "A11_Red_Vine_Face_Serum.png",
+  "lines": [
+   {
+    "text": "A11 - FRONT",
+    "score": 0.93493,
+    "panel": "front",
+    "box": [
+     509,
+     38,
+     65,
+     13
+    ]
+   },
+   {
+    "text": "PILGRIM",
+    "score": 0.99681,
+    "panel": "front",
+    "box": [
+     66,
+     67,
+     134,
+     27
+    ]
+   },
+   {
+    "text": "Red Vine Face Serum",
+    "score": 0.99969,
+    "panel": "front",
+    "box": [
+     62,
+     211,
+     432,
+     53
+    ]
+   },
+   {
+    "text": "with Resveratrol & Niacinamide",
+    "score": 0.99709,
+    "panel": "front",
+    "box": [
+     66,
+     272,
+     256,
+     23
+    ]
+   },
+   {
+    "text": "Boosts radiance",
+    "score": 0.98395,
+    "panel": "front",
+    "box": [
+     83,
+     337,
+     131,
+     21
+    ]
+   },
+   {
+    "text": "Lightweight, non-sticky",
+    "score": 0.99607,
+    "panel": "front",
+    "box": [
+     75,
+     365,
+     189,
+     25
+    ]
+   },
+   {
+    "text": "Suitable for all skin types",
+    "score": 0.98606,
+    "panel": "front",
+    "box": [
+     75,
+     394,
+     205,
+     24
+    ]
+   },
+   {
+    "text": "30 ml",
+    "score": 0.99964,
+    "panel": "front",
+    "box": [
+     64,
+     860,
+     59,
+     26
+    ]
+   },
+   {
+    "text": "A11 - BACK",
+    "score": 0.99095,
+    "panel": "back",
+    "box": [
+     1088,
+     41,
+     75,
+     16
+    ]
+   },
+   {
+    "text": "DIRECTIONS",
+    "score": 0.99992,
+    "panel": "back",
+    "box": [
+     656,
+     85,
+     93,
+     14
+    ]
+   },
+   {
+    "text": "Apply 2-3 drops on clean skin or scalp. Use daily. For external use only.",
+    "score": 0.98712,
+    "panel": "back",
+    "box": [
+     655,
+     109,
+     414,
+     18
+    ]
+   },
+   {
+    "text": "INGREDIENTS",
+    "score": 0.99995,
+    "panel": "back",
+    "box": [
+     655,
+     143,
+     103,
+     14
+    ]
+   },
+   {
+    "text": "Aqua, Glycerin, Niacinamide, Vitis Vinifera (Red Vine) Extract, Resveratrol,",
+    "score": 0.99228,
+    "panel": "back",
+    "box": [
+     656,
+     167,
+     433,
+     16
+    ]
+   },
+   {
+    "text": "Sodium Hyaluronate, Phenoxyethanol, Ethylhexylglycerin.",
+    "score": 0.98979,
+    "panel": "back",
+    "box": [
+     655,
+     184,
+     338,
+     19
+    ]
+   },
+   {
+    "text": "CAUTION",
+    "score": 0.99984,
+    "panel": "back",
+    "box": [
+     655,
+     219,
+     70,
+     16
+    ]
+   },
+   {
+    "text": "Do a patch test before use. Avoid contact with eyes. Keep out of reach of children.",
+    "score": 0.99428,
+    "panel": "back",
+    "box": [
+     656,
+     243,
+     475,
+     16
+    ]
+   },
+   {
+    "text": "Store in a cool, dry place.",
+    "score": 0.99305,
+    "panel": "back",
+    "box": [
+     655,
+     262,
+     151,
+     18
+    ]
+   },
+   {
+    "text": "Net Qty: 30 ml",
+    "score": 0.99359,
+    "panel": "back",
+    "box": [
+     667,
+     310,
+     92,
+     17
+    ]
+   },
+   {
+    "text": "MRP Rta 649.00",
+    "score": 0.9015,
+    "panel": "back",
+    "box": [
+     668,
+     335,
+     47,
+     11
+    ]
+   },
+   {
+    "text": "Batch No.: PGB2611A",
+    "score": 0.97421,
+    "panel": "back",
+    "box": [
+     668,
+     350,
+     136,
+     15
+    ]
+   },
+   {
+    "text": "Mfg. Date: 11/2026",
+    "score": 0.99101,
+    "panel": "back",
+    "box": [
+     668,
+     369,
+     118,
+     17
+    ]
+   },
+   {
+    "text": "Use before: 10/2028",
+    "score": 0.99812,
+    "panel": "back",
+    "box": [
+     668,
+     389,
+     126,
+     14
+    ]
+   },
+   {
+    "text": "Manufactured by: Sunline Cosmetics Pvt. Ltd., Plot 14, MIDC Phase2, Taloja, Ralgad410208,",
+    "score": 0.98474,
+    "panel": "back",
+    "box": [
+     655,
+     430,
+     421,
+     14
+    ]
+   },
+   {
+    "text": "Maharashtra",
+    "score": 0.99993,
+    "panel": "back",
+    "box": [
+     655,
+     446,
+     60,
+     12
+    ]
+   },
+   {
+    "text": "Mfg. Lic. No.: MH/COS/2024/1187",
+    "score": 0.99661,
+    "panel": "back",
+    "box": [
+     655,
+     460,
+     156,
+     14
+    ]
+   },
+   {
+    "text": "Marketed by: Pilgrim (mock), 5th Floor, Sample Business Park, Andheri East, Mumbal400069",
+    "score": 0.99017,
+    "panel": "back",
+    "box": [
+     655,
+     486,
+     419,
+     14
+    ]
+   },
+   {
+    "text": "Customer care: care@example.comI1800-000-0000 (Mon-Sat, 10am-6pm)",
+    "score": 0.97982,
+    "panel": "back",
+    "box": [
+     655,
+     510,
+     341,
+     15
+    ]
+   }
+  ]
+ },
+ "A12": {
+  "file": "A12_Vitamin_C_Day_Cream.png",
+  "lines": [
+   {
+    "text": "A12 -FRONT",
+    "score": 0.99117,
+    "panel": "front",
+    "box": [
+     508,
+     39,
+     66,
+     13
+    ]
+   },
+   {
+    "text": "PILGRIM",
+    "score": 0.98052,
+    "panel": "front",
+    "box": [
+     66,
+     66,
+     135,
+     29
+    ]
+   },
+   {
+    "text": "Vitamin C Day Cream",
+    "score": 0.99993,
+    "panel": "front",
+    "box": [
+     59,
+     209,
+     443,
+     60
+    ]
+   },
+   {
+    "text": "with Kakadu Plum",
+    "score": 0.99983,
+    "panel": "front",
+    "box": [
+     65,
+     271,
+     151,
+     24
+    ]
+   },
+   {
+    "text": "Brightens dull skin",
+    "score": 0.99985,
+    "panel": "front",
+    "box": [
+     81,
+     337,
+     150,
+     23
+    ]
+   },
+   {
+    "text": "Even-looking tone",
+    "score": 0.99948,
+    "panel": "front",
+    "box": [
+     80,
+     365,
+     150,
+     24
+    ]
+   },
+   {
+    "text": "For daily use",
+    "score": 0.99988,
+    "panel": "front",
+    "box": [
+     75,
+     393,
+     115,
+     26
+    ]
+   },
+   {
+    "text": "50 g",
+    "score": 0.99723,
+    "panel": "front",
+    "box": [
+     62,
+     858,
+     52,
+     33
+    ]
+   },
+   {
+    "text": "A12 - BACK",
+    "score": 0.9543,
+    "panel": "back",
+    "box": [
+     1087,
+     41,
+     75,
+     16
+    ]
+   },
+   {
+    "text": "DIRECTIONS",
+    "score": 0.99992,
+    "panel": "back",
+    "box": [
+     656,
+     85,
+     93,
+     14
+    ]
+   },
+   {
+    "text": "Apply 2-3 drops on clean skin or scalp. Use daily. For external use only.",
+    "score": 0.98712,
+    "panel": "back",
+    "box": [
+     655,
+     109,
+     414,
+     18
+    ]
+   },
+   {
+    "text": "INGREDIENTS",
+    "score": 0.99994,
+    "panel": "back",
+    "box": [
+     655,
+     143,
+     103,
+     14
+    ]
+   },
+   {
+    "text": "Aqua, Glycerin, Ascorbyl Glucoside, Terminalia Ferdinandiana Fruit Extract,",
+    "score": 0.99644,
+    "panel": "back",
+    "box": [
+     655,
+     166,
+     438,
+     17
+    ]
+   },
+   {
+    "text": "Cetearyl Alcohol, Tocopherol, Phenoxyethanol.",
+    "score": 0.99186,
+    "panel": "back",
+    "box": [
+     656,
+     186,
+     272,
+     16
+    ]
+   },
+   {
+    "text": "CAUTION",
+    "score": 0.99986,
+    "panel": "back",
+    "box": [
+     655,
+     219,
+     70,
+     16
+    ]
+   },
+   {
+    "text": "Do a patch test before use. Avoid contact with eyes. Keep out of reach of children.",
+    "score": 0.99428,
+    "panel": "back",
+    "box": [
+     656,
+     243,
+     475,
+     16
+    ]
+   },
+   {
+    "text": "Store in a cool, dry place.",
+    "score": 0.9912,
+    "panel": "back",
+    "box": [
+     655,
+     262,
+     151,
+     18
+    ]
+   },
+   {
+    "text": "Net Qty: 50 g",
+    "score": 0.97241,
+    "panel": "back",
+    "box": [
+     667,
+     309,
+     87,
+     19
+    ]
+   },
+   {
+    "text": "MRP Rs 499.00(Inclusive of all taxes)",
+    "score": 0.96808,
+    "panel": "back",
+    "box": [
+     667,
+     330,
+     212,
+     20
+    ]
+   },
+   {
+    "text": "Batch No.: PGB2611A",
+    "score": 0.99722,
+    "panel": "back",
+    "box": [
+     668,
+     352,
+     136,
+     15
+    ]
+   },
+   {
+    "text": "Mfg. Date: 11/2026",
+    "score": 0.97592,
+    "panel": "back",
+    "box": [
+     668,
+     373,
+     117,
+     16
+    ]
+   },
+   {
+    "text": "Use before: 10/2028",
+    "score": 0.99741,
+    "panel": "back",
+    "box": [
+     668,
+     392,
+     126,
+     14
+    ]
+   },
+   {
+    "text": "Manufactured by: Sunline Cosmetics Pvt. Ltd., Plot 14, MIDC Phase 2, Taloja, Ralgad410208,",
+    "score": 0.97644,
+    "panel": "back",
+    "box": [
+     655,
+     433,
+     422,
+     14
+    ]
+   },
+   {
+    "text": "Maharashtra",
+    "score": 0.99994,
+    "panel": "back",
+    "box": [
+     655,
+     449,
+     60,
+     13
+    ]
+   },
+   {
+    "text": "Mfg. Lic. No.: MH/COS/2024/1187",
+    "score": 0.99373,
+    "panel": "back",
+    "box": [
+     655,
+     463,
+     156,
+     14
+    ]
+   },
+   {
+    "text": "Marketed by: Pilgrim (mock), 5th Floor, Sample Business Park, Andheri East, Mumbal400069",
+    "score": 0.98968,
+    "panel": "back",
+    "box": [
+     655,
+     489,
+     419,
+     14
+    ]
+   },
+   {
+    "text": "Customer care: care@example.com11800-000-0000 (Mon-Sat, 10am-6pm)",
+    "score": 0.98047,
+    "panel": "back",
+    "box": [
+     655,
+     513,
+     341,
+     15
+    ]
+   }
+  ]
+ }
+}

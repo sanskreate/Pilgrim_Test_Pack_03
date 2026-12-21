@@ -1,0 +1,20 @@
+artwork,error_type,detail
+A01,NONE,No problems found
+A02,MRP_MISMATCH,"MRP on the pack is Rs 499, but the product master says Rs 449. (rule 1.3)"
+A03,MISSING_NET_QUANTITY,Net quantity is not on the front or back. It should be 30 ml. (rule 1.2)
+A04,PROHIBITED_MEDICAL_CLAIM,"""Cures hair fall in 2 weeks"" uses medical wording (cure), which is never allowed. (rule 3.2)"
+A04,PROHIBITED_ABSOLUTE_CLAIM,"""100% guaranteed results"" uses absolute wording (100%, guaranteed), which is never allowed. (rule 3.3)"
+A05,INGREDIENT_MISSING,"""Ascorbyl Glucoside"" is in the product master but not on the pack. (rule 1.11)"
+A06,MISSING_BATCH_NUMBER,"No ""Batch No."" on the pack. (rule 1.5)"
+A06,MISSING_EXPIRY,Expiry / use before date is missing. (rule 1.7)
+A07,SPELLING_ERROR,"Product name: ""Niacinamde"" should be ""Niacinamide"". (rule 2.2)"
+A07,SPELLING_ERROR,"Ingredient: ""Niacinamde"" should be ""Niacinamide"". (rule 2.2)"
+A07,SPELLING_ERROR,"Heading: ""DIRECTONS"" should be ""DIRECTIONS"". (rule 2.2)"
+A08,NONE,No problems found
+A09,NET_QUANTITY_WRONG_UNIT,"Net quantity on the back and front is 200 g, but the product master says 200 ml. (rule 1.2)"
+A10,MISSING_MANUFACTURER,"Manufacturer name and address are missing. ""Marketed by"" is a different declaration and does not count. (rule 1.8)"
+A10,MISSING_LICENCE_NUMBER,Manufacturing licence number is missing. (rule 1.9)
+A10,MISSING_CUSTOMER_CARE,No customer care email or phone number. (rule 1.10)
+A11,MISSING_TAX_INCLUSIVE_TEXT,"""Inclusive of all taxes"" is missing next to the MRP. (rule 1.4)"
+A11,MRP_TOO_SMALL,MRP text is about 5px tall; the ingredient list is about 10px. It must be at least as large. (rule 2.1)
+A12,NONE,No problems found

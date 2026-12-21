@@ -1,0 +1,138 @@
+{% extends "base.html" %}
+{% block title %}{{ art.code }}{% endblock %}
+{% block content %}
+<p><a href="/">All artworks</a></p>
+<div class="title">
+  <h1>{{ art.code }} <span>{{ art.product.name }}</span></h1>
+  {% if v.check.status == "done" %}<a class="button" href="/api/versions/{{ v.id }}/report.csv">Export check report</a>{% endif %}
+</div>
+
+<nav class="filters" aria-label="Versions">
+  {% for x in art.versions %}
+  <a class="button {% if x.id == v.id %}on{% endif %}" href="/artworks/{{ art.id }}?v={{ x.id }}">
+    v{{ x.number }} <span class="status {{ x.status }}">{{ STATUS[x.status] }}</span>
+  </a>
+  {% endfor %}
+</nav>
+{% if ready and ready.id != art.versions[0].id %}
+<p class="note">v{{ ready.number }} is the version to print until v{{ art.versions[0].number }} has every approval.</p>
+{% endif %}
+
+<div class="split">
+  <div class="art">
+    <div class="frame">
+      <img src="/api/versions/{{ v.id }}/image" alt="Artwork v{{ v.number }}, front and back panels">
+      {% for b in boxes %}
+      <span class="box {{ b.severity }}" style="left: {{ b.left }}%; top: {{ b.top }}%; width: {{ b.width }}%; height: {{ b.height }}%"><span class="num">{{ b.n }}</span></span>
+      {% endfor %}
+    </div>
+    <p class="hint">{{ v.filename }}, uploaded by {{ v.uploaded_by }} on {{ v.uploaded_at | when }}. {{ v.note }}</p>
+  </div>
+
+  <div>
+    <section>
+      <h2>Automated check</h2>
+      {% set c = v.check %}
+      {% if c.status == "failed" %}
+        <p class="error">The check couldn't finish ({{ c.error }}).</p>
+        <form method="post" action="/versions/{{ v.id }}/retry"><button>Try again</button></form>
+      {% elif c.status != "done" %}
+        <p class="working">Reading the label and checking it. This usually takes under a minute, and this page updates by itself.</p>
+      {% else %}
+        {% if v.open_errors %}<p class="verdict bad">{{ plural(v.open_errors, "error") }} to fix before printing</p>
+        {% elif errors %}<p class="verdict good">Every error was dismissed by a reviewer</p>
+        {% else %}<p class="verdict good">No errors found</p>{% endif %}
+        <p class="hint">
+          Finished in {{ c.started_at | took(c.finished_at) }}.
+          {% if c.ai_status.startswith("ok") %}Read by OCR and by AI.{% else %}Read by OCR only. AI second reader {{ c.ai_status }}.{% endif %}
+          The numbers match the boxes on the artwork.
+        </p>
+      {% endif %}
+
+      <ol class="findings">
+        {% for f in v.findings %}
+        <li class="{{ f.severity }} {{ 'dismissed' if f.dismissed_by }}">
+          <span class="num">{{ f.n }}</span>
+          <strong>{{ f.error_type | label }}</strong>
+          <span class="rule">Rule {{ f.rule }}{% if f.severity == "warning" %}, check by eye{% endif %}{% if f.source == "ai" %}, AI opinion{% endif %}</span>
+          <p>{{ f.detail }}</p>
+          {% if f.dismissed_by %}<p class="hint">Dismissed by {{ f.dismissed_by }}: {{ f.dismiss_reason }}</p>{% endif %}
+          {% if v.can_review and f.severity == "error" and not f.dismissed_by %}
+          <details>
+            <summary>Not a problem</summary>
+            <form method="post" action="/findings/{{ f.id }}/dismiss">
+              <input type="hidden" name="version_id" value="{{ v.id }}">
+              <label>Why is this not a problem? <input name="reason" required minlength="5"></label>
+              <button>Dismiss error</button>
+            </form>
+          </details>
+          {% endif %}
+        </li>
+        {% endfor %}
+      </ol>
+    </section>
+
+    <section>
+      <h2>Approvals</h2>
+      <ol class="steps">
+        {% for s in v.steps %}
+        <li class="{{ s.state }}">
+          <strong>{{ s.name }}</strong>
+          <span>
+            {% if s.state == "approved" %}Approved by {{ s.actor }}, took {{ s.started_at | took(s.decided_at) }}
+            {% elif s.state == "rejected" %}Rejected by {{ s.actor }}, took {{ s.started_at | took(s.decided_at) }}
+            {% elif s.state == "current" %}Waiting for {{ s.started_at | took }}
+            {% else %}Not started{% endif %}
+          </span>
+          {% if s.comment %}<q>{{ s.comment }}</q>{% endif %}
+        </li>
+        {% endfor %}
+      </ol>
+
+      {% if v.can_review %}
+      <form class="decide" method="post" action="/versions/{{ v.id }}/decision">
+        <label>Your comment <textarea name="comment" rows="3" maxlength="1000" required placeholder="Required if you reject"></textarea></label>
+        <div class="actions">
+          <button class="danger" name="decision" value="reject">Reject</button>
+          <button class="primary" name="decision" value="approve" formnovalidate {% if v.open_errors %}disabled{% endif %}>Approve</button>
+        </div>
+        {% if v.open_errors %}<p class="hint">To approve, first dismiss each error with a reason.</p>{% endif %}
+      </form>
+      {% endif %}
+      {% if v.own_upload %}<p class="note">You uploaded this version, so someone else has to review it.</p>{% endif %}
+    </section>
+
+    {% if can_upload %}
+    <section>
+      <details>
+        <summary>Upload new version</summary>
+        <form method="post" action="/artworks/{{ art.id }}/versions" enctype="multipart/form-data">
+          <label>Artwork image
+            <input name="file" type="file" accept="image/png,image/jpeg,image/webp" required>
+            <small>PNG, JPG or WebP, up to 10 MB, with front and back panels in one image.</small>
+          </label>
+          <label>What changed (optional) <textarea name="note" rows="2" maxlength="500"></textarea></label>
+          <p class="hint">Approvals start again from the design lead.</p>
+          <button class="primary">Upload and check</button>
+        </form>
+      </details>
+    </section>
+    {% endif %}
+  </div>
+</div>
+
+<section>
+  <h2>History</h2>
+  <p class="hint">Entries can be added but never edited or deleted. Each one is sealed to the one before it.</p>
+  <ul class="history">
+    {% for e in art.history %}
+    <li>
+      <time datetime="{{ e.at }}">{{ e.at | when }}</time>
+      <span>v{{ e.version }}</span>
+      <div><strong>{{ e.actor }}</strong> {{ e.text }}{% if e.comment or e.reason %}<q>{{ e.comment or e.reason }}</q>{% endif %}</div>
+      <code title="Seal: {{ e.hash }}">{{ e.hash[:8] }}</code>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endblock %}

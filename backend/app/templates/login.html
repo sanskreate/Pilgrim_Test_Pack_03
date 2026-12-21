@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Log in{% endblock %}
+{% block content %}
+<form class="login" method="post" action="/login">
+  <h1>Pack artwork checker</h1>
+  <p>Check label artwork against the rules, then take it through approval to print.</p>
+  <input type="hidden" name="next" value="{{ next }}">
+  <label>Email <input name="email" type="email" value="{{ email or '' }}" autocomplete="username" required autofocus></label>
+  <label>Password <input name="password" type="password" autocomplete="current-password" required></label>
+  <button class="primary">Log in</button>
+</form>
+{% endblock %}

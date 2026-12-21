@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}New artwork{% endblock %}
+{% block content %}
+<p><a href="/">All artworks</a></p>
+<form class="card narrow" method="post" action="/artworks/new" enctype="multipart/form-data">
+  <h1>New artwork</h1>
+  <label>Artwork code
+    <input name="code" value="{{ form.code or '' }}" required maxlength="40" pattern="[A-Za-z0-9][A-Za-z0-9_\-]*" placeholder="A13">
+  </label>
+  <label>Product
+    <select name="product_code" required>
+      <option value="">Choose a product</option>
+      {% for p in products %}
+      <option value="{{ p.code }}" {% if p.code == form.product_code %}selected{% endif %}>{{ p.name }}</option>
+      {% endfor %}
+    </select>
+  </label>
+  <label>Artwork image
+    <input name="file" type="file" accept="image/png,image/jpeg,image/webp" required>
+    <small>PNG, JPG or WebP, up to 10 MB, with front and back panels in one image.</small>
+  </label>
+  <label>What changed (optional) <textarea name="note" rows="2" maxlength="500">{{ form.note or '' }}</textarea></label>
+  <div class="actions">
+    <a class="button" href="/">Cancel</a>
+    <button class="primary">Upload and check</button>
+  </div>
+</form>
+{% endblock %}

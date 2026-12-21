@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block title %}Artworks{% endblock %}
+{% block content %}
+<div class="title">
+  <h1>Artworks</h1>
+  <a class="button" href="/api/report.csv">Export check results</a>
+  {% if user.role in ("designer", "design_lead") %}<a class="button primary" href="/artworks/new">New artwork</a>{% endif %}
+</div>
+
+<nav class="filters" aria-label="Filter artworks">
+  {% for key, name in filters.items() %}
+  <a class="button {% if key == show %}on{% endif %}" href="/?show={{ key }}">{{ name }} <span>{{ counts[key] }}</span></a>
+  {% endfor %}
+</nav>
+
+{% if rows %}
+<div class="scroll">
+  <table>
+    <thead>
+      <tr><th>Artwork</th><th>Product</th><th>Version</th><th>Status</th><th>Open errors</th><th>Waiting on</th><th>Ready to print</th></tr>
+    </thead>
+    <tbody>
+      {% for r in rows %}
+      <tr>
+        <td><a href="/artworks/{{ r.id }}">{{ r.code }}</a></td>
+        <td>{{ r.product }}</td>
+        <td>v{{ r.number }}</td>
+        <td><span class="status {{ r.status }}">{{ STATUS[r.status] }}</span></td>
+        <td class="{{ 'bad' if r.open_errors }}">{{ '' if r.status == 'checking' else r.open_errors }}</td>
+        <td>
+          {% if r.waiting == "You" %}<strong>You</strong>{% else %}{{ r.waiting }}{% endif %}
+          {% if r.waiting_since %}<small>for {{ r.waiting_since | took }}</small>{% endif %}
+        </td>
+        <td>{{ 'v%d' % r.ready_version if r.ready_version }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% elif show == "mine" %}
+<p class="empty">Nothing is waiting on you.</p>
+{% elif total %}
+<p class="empty">No artworks here.</p>
+{% else %}
+<p class="empty">No artworks yet.</p>
+{% endif %}
+
+<p class="proof">
+  <a href="/?show={{ show }}&verify=1">Verify the approval history</a>
+  {% if proof %}
+    {% if proof.ok %}<span class="good">All {{ proof.events }} events are intact and match the current records.</span>
+    {% else %}<span class="bad">{{ proof.problems | join(" ") }}</span>{% endif %}
+  {% endif %}
+</p>
+{% endblock %}
