@@ -8,3 +8,7 @@ dist/
 *.db
 *.db-*
 eval_out/
+
+AWS.md
+demo_a02.md
+demo_walkthrough.md
